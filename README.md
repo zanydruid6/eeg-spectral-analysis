@@ -34,9 +34,3 @@ Both spectrograms use a standardized color scale of -100 to 45 dB/Hz.
 
 ### Stationarity
 Based on the spectrograms, the EEG signal showed non-stationary characteristics, with visible changes in frequency distribution over the 360-second interval, typical of sleep-stage transitions.
-
-## Usage
-
-1. Clone this repository:
-```bash
-git clone https://github.com/zanydruid6/eeg-spectral-analysis.git
