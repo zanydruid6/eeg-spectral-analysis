@@ -35,14 +35,6 @@ Both spectrograms use a standardized color scale of -100 to 45 dB/Hz.
 ### Stationarity
 Based on the spectrograms, the EEG signal showed non-stationary characteristics, with visible changes in frequency distribution over the 360-second interval, typical of sleep-stage transitions.
 
-## Figures
-
-### Figure 1: PSD Comparison (Welch's Method)
-![PSD Comparison](results/psd_comparison.png)
-
-### Figure 2: Spectrogram Comparison
-![Spectrogram Comparison](results/spectrogram_comparison.png)
-
 ## Usage
 
 1. Clone this repository:
